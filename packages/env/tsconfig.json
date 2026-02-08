@@ -1,0 +1,3 @@
+{
+  "extends": "@openbench/config/tsconfig.base.json"
+}

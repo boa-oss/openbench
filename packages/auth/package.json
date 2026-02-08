@@ -1,0 +1,24 @@
+{
+  "name": "@openbench/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@openbench/db": "workspace:*",
+    "@openbench/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@openbench/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
