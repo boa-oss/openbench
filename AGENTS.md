@@ -48,3 +48,7 @@ Authentication is powered by Better Auth:
 - Each app has its own `package.json` and dependencies
 - Run commands from the root to execute across all workspaces
 - Run workspace-specific commands with `bun run command-name`
+
+## MUST DO
+
+- Read `.agents/OVERVIEW.md` to understand the project and the scope
