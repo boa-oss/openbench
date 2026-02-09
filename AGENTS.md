@@ -14,6 +14,7 @@ This is a monorepo with the following structure:
 - **`packages/db/`** - Database schema and utilities
 - **`packages/env/`** - Shared environment variables and validation
 - **`packages/config/`** - Shared TypeScript configuration
+- **`packages/sdk/`** - OpenBench SDK (library package built with bunup)
 
 ## Available Scripts
 
@@ -41,6 +42,17 @@ Authentication is powered by Better Auth:
 
 - Auth configuration is in `packages/auth/src/`
 - Web app auth client is in `apps/web/src/lib/auth-client.ts`
+
+## SDK Package
+
+The `packages/sdk/` directory contains the OpenBench SDK - a TypeScript library package built with [bunup](https://bunup.sh). Unlike app packages, library packages:
+
+- Output compiled code to `dist/`
+- Generate declaration files (`.d.ts`) for types
+- Use `exports` field in package.json for public API
+- Are intended to be published or consumed by other projects
+
+Build SDK with: `bun run build` (from root) or `bun run build` (from `packages/sdk/`)
 
 ## Key Points
 
